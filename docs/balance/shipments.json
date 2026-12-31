@@ -1,0 +1,4711 @@
+{
+  "version": 3,
+  "minimumLots": 600,
+  "designTierPct": [
+    60,
+    30,
+    9,
+    1
+  ],
+  "rules": [
+    "公示起拍价和报价档位属于可见字段",
+    "货柜生成器先固定货品、加工养护成本和运输档案",
+    "场地抽样的审计熵流和经营模拟使用相同的宽候选池，固定案例独立",
+    "不筛选成功路线或高值种子"
+  ],
+  "distribution": [
+    {
+      "venue": "warehouse",
+      "samples": 600,
+      "uniqueMain": 14,
+      "uniqueFingerprints": 600,
+      "uniqueCompositions": 304,
+      "stagePool": 14,
+      "goodsRange": [
+        3,
+        4
+      ],
+      "grossKgRange": [
+        17,
+        227
+      ],
+      "regionIndustryMatchPct": 100,
+      "tiers": [
+        {
+          "tier": 0,
+          "name": "普通",
+          "count": 388,
+          "percent": 64.67,
+          "design": 60
+        },
+        {
+          "tier": 1,
+          "name": "经营",
+          "count": 154,
+          "percent": 25.67,
+          "design": 30
+        },
+        {
+          "tier": 2,
+          "name": "高值",
+          "count": 53,
+          "percent": 8.83,
+          "design": 9
+        },
+        {
+          "tier": 3,
+          "name": "罕见",
+          "count": 5,
+          "percent": 0.83,
+          "design": 1
+        }
+      ],
+      "grades": [
+        111,
+        182,
+        129,
+        178
+      ],
+      "byKind": {
+        "chair": 35,
+        "cabinet": 46,
+        "sewing": 47,
+        "bench": 58,
+        "radio": 40,
+        "cart": 33,
+        "chest": 49,
+        "bicycle": 51,
+        "typewriter": 37,
+        "console": 40,
+        "amplifier": 39,
+        "fan": 37,
+        "racket": 44,
+        "wheel": 44
+      },
+      "byPort": {
+        "奥克兰": 45,
+        "波特兰": 63,
+        "横滨": 49,
+        "西雅图": 93,
+        "上海": 84,
+        "长滩": 80,
+        "宁波": 60,
+        "汉堡": 20,
+        "大阪": 44,
+        "利物浦": 32,
+        "里斯本": 17,
+        "马赛": 6,
+        "鹿特丹": 7
+      },
+      "byIndustry": {
+        "旅馆改装": 61,
+        "工厂宿舍": 81,
+        "公寓寄存": 77,
+        "巡展仓库": 35,
+        "船坞后勤": 41,
+        "旧店清场": 72,
+        "设备租赁": 36,
+        "巡赛承运商": 36,
+        "展会撤场": 21,
+        "社区剧场": 18,
+        "俱乐部清退": 26,
+        "校队器材房": 33,
+        "修配行": 23,
+        "二手电器行": 18,
+        "演出器材库": 22
+      },
+      "themes": {
+        "clear": 337,
+        "damage": 240,
+        "archive": 23
+      },
+      "viaPct": 0,
+      "copiedSealPct": 0,
+      "wrongSealPct": 48.83,
+      "oldPhotoPct": 0,
+      "crateReusePct": 0,
+      "premiumPct": 25.83,
+      "premiumOrdinaryCount": 71,
+      "protectivePaddingPct": 28.17,
+      "slowPct": 19.33,
+      "means": {
+        "netBeforeBid": 667,
+        "cost": 98
+      },
+      "seeds": 200
+    },
+    {
+      "venue": "regional",
+      "samples": 600,
+      "uniqueMain": 19,
+      "uniqueFingerprints": 600,
+      "uniqueCompositions": 476,
+      "stagePool": 19,
+      "goodsRange": [
+        3,
+        5
+      ],
+      "grossKgRange": [
+        24,
+        240
+      ],
+      "regionIndustryMatchPct": 100,
+      "tiers": [
+        {
+          "tier": 0,
+          "name": "普通",
+          "count": 357,
+          "percent": 59.5,
+          "design": 60
+        },
+        {
+          "tier": 1,
+          "name": "经营",
+          "count": 190,
+          "percent": 31.67,
+          "design": 30
+        },
+        {
+          "tier": 2,
+          "name": "高值",
+          "count": 48,
+          "percent": 8,
+          "design": 9
+        },
+        {
+          "tier": 3,
+          "name": "罕见",
+          "count": 5,
+          "percent": 0.83,
+          "design": 1
+        }
+      ],
+      "grades": [
+        99,
+        152,
+        164,
+        185
+      ],
+      "byKind": {
+        "gramophone": 42,
+        "projector": 35,
+        "camera": 27,
+        "amplifier": 39,
+        "bicycle": 28,
+        "bench": 35,
+        "sewing": 35,
+        "cart": 37,
+        "radio": 25,
+        "racket": 27,
+        "chest": 23,
+        "wheel": 30,
+        "chair": 28,
+        "arcade": 29,
+        "console": 37,
+        "compressor": 30,
+        "typewriter": 37,
+        "cabinet": 28,
+        "fan": 28
+      },
+      "byPort": {
+        "马赛": 49,
+        "大阪": 51,
+        "长滩": 77,
+        "汉堡": 51,
+        "利物浦": 21,
+        "西雅图": 68,
+        "奥克兰": 33,
+        "横滨": 54,
+        "波特兰": 50,
+        "上海": 77,
+        "里斯本": 10,
+        "鹿特丹": 25,
+        "宁波": 34
+      },
+      "byIndustry": {
+        "演出器材库": 55,
+        "社区剧场": 58,
+        "二手电器行": 48,
+        "展会撤场": 48,
+        "校队器材房": 21,
+        "船坞后勤": 31,
+        "旧店清场": 55,
+        "旅馆改装": 56,
+        "巡展仓库": 34,
+        "工厂宿舍": 57,
+        "设备租赁": 34,
+        "修配行": 33,
+        "巡赛承运商": 17,
+        "公寓寄存": 36,
+        "俱乐部清退": 17
+      },
+      "themes": {
+        "damage": 161,
+        "reuse": 242,
+        "relay": 185,
+        "archive": 12
+      },
+      "viaPct": 46.67,
+      "copiedSealPct": 0,
+      "wrongSealPct": 41.83,
+      "oldPhotoPct": 0,
+      "crateReusePct": 40.33,
+      "premiumPct": 27.5,
+      "premiumOrdinaryCount": 77,
+      "protectivePaddingPct": 24.5,
+      "slowPct": 21.5,
+      "means": {
+        "netBeforeBid": 889,
+        "cost": 179
+      },
+      "seeds": 150
+    },
+    {
+      "venue": "harbor",
+      "samples": 600,
+      "uniqueMain": 24,
+      "uniqueFingerprints": 600,
+      "uniqueCompositions": 513,
+      "stagePool": 24,
+      "goodsRange": [
+        3,
+        5
+      ],
+      "grossKgRange": [
+        31,
+        455
+      ],
+      "regionIndustryMatchPct": 100,
+      "tiers": [
+        {
+          "tier": 0,
+          "name": "普通",
+          "count": 348,
+          "percent": 58,
+          "design": 60
+        },
+        {
+          "tier": 1,
+          "name": "经营",
+          "count": 192,
+          "percent": 32,
+          "design": 30
+        },
+        {
+          "tier": 2,
+          "name": "高值",
+          "count": 57,
+          "percent": 9.5,
+          "design": 9
+        },
+        {
+          "tier": 3,
+          "name": "罕见",
+          "count": 3,
+          "percent": 0.5,
+          "design": 1
+        }
+      ],
+      "grades": [
+        89,
+        169,
+        146,
+        196
+      ],
+      "byKind": {
+        "sextant": 24,
+        "amplifier": 24,
+        "bike": 23,
+        "typewriter": 22,
+        "cart": 29,
+        "projector": 22,
+        "racket": 31,
+        "telescope": 26,
+        "radio": 23,
+        "cabinet": 25,
+        "console": 22,
+        "vase": 26,
+        "sewing": 23,
+        "safe": 24,
+        "chair": 28,
+        "fan": 20,
+        "compressor": 25,
+        "camera": 24,
+        "arcade": 29,
+        "chest": 33,
+        "wheel": 26,
+        "bench": 20,
+        "bicycle": 23,
+        "gramophone": 28
+      },
+      "byPort": {
+        "汉堡": 37,
+        "长滩": 71,
+        "横滨": 55,
+        "西雅图": 70,
+        "宁波": 52,
+        "奥克兰": 33,
+        "上海": 46,
+        "大阪": 51,
+        "利物浦": 35,
+        "安特卫普": 17,
+        "波特兰": 34,
+        "马赛": 37,
+        "鹿特丹": 43,
+        "里斯本": 19
+      },
+      "byIndustry": {
+        "海外商会": 21,
+        "演出器材库": 32,
+        "巡展仓库": 36,
+        "旅馆改装": 39,
+        "修配行": 25,
+        "二手电器行": 39,
+        "巡赛承运商": 19,
+        "展览布置行": 24,
+        "旧店清场": 48,
+        "船坞后勤": 48,
+        "工厂宿舍": 47,
+        "俱乐部清退": 23,
+        "旧馆调拨": 20,
+        "遗产保管": 11,
+        "设备租赁": 38,
+        "展会撤场": 39,
+        "社区剧场": 39,
+        "公寓寄存": 40,
+        "校队器材房": 12
+      },
+      "themes": {
+        "clone": 163,
+        "reuse": 180,
+        "relay": 144,
+        "archive": 12,
+        "damage": 101
+      },
+      "viaPct": 66.5,
+      "copiedSealPct": 27.17,
+      "wrongSealPct": 15.83,
+      "oldPhotoPct": 0,
+      "crateReusePct": 30,
+      "premiumPct": 25.33,
+      "premiumOrdinaryCount": 56,
+      "protectivePaddingPct": 29,
+      "slowPct": 27,
+      "means": {
+        "netBeforeBid": 1069,
+        "cost": 240
+      },
+      "seeds": 120
+    },
+    {
+      "venue": "gallery",
+      "samples": 600,
+      "uniqueMain": 19,
+      "uniqueFingerprints": 600,
+      "uniqueCompositions": 520,
+      "stagePool": 19,
+      "goodsRange": [
+        3,
+        6
+      ],
+      "grossKgRange": [
+        34,
+        481
+      ],
+      "regionIndustryMatchPct": 100,
+      "tiers": [
+        {
+          "tier": 0,
+          "name": "普通",
+          "count": 353,
+          "percent": 58.83,
+          "design": 60
+        },
+        {
+          "tier": 1,
+          "name": "经营",
+          "count": 181,
+          "percent": 30.17,
+          "design": 30
+        },
+        {
+          "tier": 2,
+          "name": "高值",
+          "count": 60,
+          "percent": 10,
+          "design": 9
+        },
+        {
+          "tier": 3,
+          "name": "罕见",
+          "count": 6,
+          "percent": 1,
+          "design": 1
+        }
+      ],
+      "grades": [
+        98,
+        162,
+        135,
+        205
+      ],
+      "byKind": {
+        "bike": 36,
+        "vase": 35,
+        "chair": 30,
+        "cabinet": 28,
+        "racket": 26,
+        "console": 37,
+        "projector": 26,
+        "amplifier": 32,
+        "safe": 26,
+        "chest": 43,
+        "camera": 32,
+        "telescope": 33,
+        "painting": 31,
+        "gramophone": 25,
+        "sextant": 30,
+        "watch": 41,
+        "sewing": 29,
+        "typewriter": 27,
+        "bicycle": 33
+      },
+      "byPort": {
+        "鹿特丹": 29,
+        "宁波": 72,
+        "奥克兰": 28,
+        "波特兰": 37,
+        "利物浦": 44,
+        "大阪": 40,
+        "汉堡": 69,
+        "上海": 58,
+        "长滩": 30,
+        "马赛": 53,
+        "横滨": 49,
+        "安特卫普": 34,
+        "里斯本": 29,
+        "西雅图": 28
+      },
+      "byIndustry": {
+        "设备租赁": 17,
+        "展览布置行": 48,
+        "旅馆改装": 44,
+        "公寓寄存": 35,
+        "巡赛承运商": 16,
+        "社区剧场": 28,
+        "演出器材库": 46,
+        "修配行": 16,
+        "校队器材房": 22,
+        "海外商会": 40,
+        "旧馆调拨": 40,
+        "船坞后勤": 15,
+        "二手电器行": 34,
+        "遗产保管": 42,
+        "旧店清场": 44,
+        "展会撤场": 44,
+        "巡展仓库": 14,
+        "俱乐部清退": 21,
+        "工厂宿舍": 34
+      },
+      "themes": {
+        "clone": 159,
+        "damage": 74,
+        "reuse": 95,
+        "repair": 109,
+        "archive": 11,
+        "relay": 79,
+        "mismatch": 73
+      },
+      "viaPct": 80,
+      "copiedSealPct": 30.83,
+      "wrongSealPct": 12.5,
+      "oldPhotoPct": 30.33,
+      "crateReusePct": 15.83,
+      "premiumPct": 35,
+      "premiumOrdinaryCount": 103,
+      "protectivePaddingPct": 26.17,
+      "slowPct": 32.17,
+      "means": {
+        "netBeforeBid": 1678,
+        "cost": 397
+      },
+      "seeds": 120
+    },
+    {
+      "venue": "vault",
+      "samples": 600,
+      "uniqueMain": 22,
+      "uniqueFingerprints": 600,
+      "uniqueCompositions": 529,
+      "stagePool": 22,
+      "goodsRange": [
+        3,
+        6
+      ],
+      "grossKgRange": [
+        40,
+        485
+      ],
+      "regionIndustryMatchPct": 100,
+      "tiers": [
+        {
+          "tier": 0,
+          "name": "普通",
+          "count": 374,
+          "percent": 62.33,
+          "design": 60
+        },
+        {
+          "tier": 1,
+          "name": "经营",
+          "count": 168,
+          "percent": 28,
+          "design": 30
+        },
+        {
+          "tier": 2,
+          "name": "高值",
+          "count": 50,
+          "percent": 8.33,
+          "design": 9
+        },
+        {
+          "tier": 3,
+          "name": "罕见",
+          "count": 8,
+          "percent": 1.33,
+          "design": 1
+        }
+      ],
+      "grades": [
+        91,
+        174,
+        164,
+        171
+      ],
+      "byKind": {
+        "safe": 22,
+        "bicycle": 32,
+        "watch": 31,
+        "wheel": 25,
+        "sextant": 28,
+        "gramophone": 29,
+        "racket": 27,
+        "vase": 26,
+        "telescope": 33,
+        "projector": 29,
+        "console": 24,
+        "camera": 33,
+        "chair": 28,
+        "chest": 27,
+        "painting": 33,
+        "cabinet": 20,
+        "sewing": 26,
+        "crown": 20,
+        "arcade": 30,
+        "bike": 29,
+        "amplifier": 27,
+        "typewriter": 21
+      },
+      "byPort": {
+        "鹿特丹": 36,
+        "利物浦": 45,
+        "马赛": 49,
+        "里斯本": 45,
+        "长滩": 51,
+        "宁波": 53,
+        "大阪": 47,
+        "上海": 48,
+        "西雅图": 22,
+        "奥克兰": 26,
+        "波特兰": 42,
+        "汉堡": 46,
+        "安特卫普": 45,
+        "横滨": 45
+      },
+      "byIndustry": {
+        "修配行": 21,
+        "校队器材房": 18,
+        "遗产保管": 36,
+        "海外商会": 45,
+        "社区剧场": 45,
+        "俱乐部清退": 22,
+        "展会撤场": 50,
+        "巡赛承运商": 19,
+        "公寓寄存": 36,
+        "展览布置行": 56,
+        "工厂宿舍": 29,
+        "二手电器行": 37,
+        "旅馆改装": 33,
+        "船坞后勤": 19,
+        "演出器材库": 40,
+        "设备租赁": 16,
+        "旧店清场": 24,
+        "巡展仓库": 20,
+        "旧馆调拨": 34
+      },
+      "themes": {
+        "clone": 176,
+        "reuse": 100,
+        "repair": 89,
+        "relay": 85,
+        "damage": 72,
+        "mismatch": 70,
+        "archive": 8
+      },
+      "viaPct": 91,
+      "copiedSealPct": 31,
+      "wrongSealPct": 13.17,
+      "oldPhotoPct": 26.5,
+      "crateReusePct": 16.67,
+      "premiumPct": 35.17,
+      "premiumOrdinaryCount": 95,
+      "protectivePaddingPct": 30.17,
+      "slowPct": 30.33,
+      "means": {
+        "netBeforeBid": 2268,
+        "cost": 616
+      },
+      "seeds": 120
+    }
+  ],
+  "fixedCases": [
+    {
+      "seed": "YARDF01",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "warehouse",
+      "kind": "fan",
+      "grade": 1,
+      "tier": 0,
+      "source": "宿舍管理处",
+      "port": "长滩",
+      "via": null,
+      "theme": "reuse",
+      "fingerprint": "fan|1|长滩||防尘毡|0|kit-0|flask-1",
+      "composition": "fan|flask|kit",
+      "cashValue": 230,
+      "gross": 40,
+      "goods": 3,
+      "slots": 3,
+      "netSale": 275,
+      "expense": 45,
+      "wrongSeal": true,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": true,
+      "premium": false,
+      "protectivePadding": false,
+      "slow": true,
+      "id": "350-1",
+      "price": 300,
+      "net": 230,
+      "profit": 0,
+      "cash": 1800,
+      "winner": "boss",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": true,
+      "found": 3,
+      "documents": 2,
+      "links": 2,
+      "goal": 2100,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": true,
+      "aiMargin": -70,
+      "canOptOut": true,
+      "bids": 1,
+      "caseDescription": "宿舍关停后借了厂史馆的旧木箱，封面年份早于箱内的装配批号。",
+      "opponents": [
+        "jeweler",
+        "scholar"
+      ]
+    },
+    {
+      "seed": "YARDF02",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "warehouse",
+      "kind": "sewing",
+      "grade": 2,
+      "tier": 1,
+      "source": "帆布工场",
+      "port": "上海",
+      "via": null,
+      "theme": "damage",
+      "fingerprint": "sewing|2|上海||防尘毡|2|kit-2|key-1|tea-0",
+      "composition": "sewing|key|kit|tea",
+      "cashValue": 780,
+      "gross": 49,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 970,
+      "expense": 190,
+      "wrongSeal": false,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": false,
+      "protectivePadding": true,
+      "slow": false,
+      "id": "778-1",
+      "price": 200,
+      "net": 780,
+      "profit": 580,
+      "cash": 2380,
+      "winner": "you",
+      "bought": true,
+      "loss": false,
+      "sold": true,
+      "passed": false,
+      "prudent": false,
+      "found": 3,
+      "documents": 2,
+      "links": 2,
+      "goal": 2100,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": false,
+      "aiLoss": false,
+      "aiMargin": 0,
+      "canOptOut": false,
+      "bids": 1,
+      "caseDescription": "吊装时一角受撞。压脚和传动轮要修，随货工具仍可整套出售。",
+      "opponents": [
+        "technician",
+        "curator"
+      ]
+    },
+    {
+      "seed": "HUBSF03",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "regional",
+      "kind": "bicycle",
+      "grade": 3,
+      "tier": 1,
+      "source": "运动会器材库",
+      "port": "西雅图",
+      "via": null,
+      "theme": "relay",
+      "fingerprint": "bicycle|3|西雅图||防潮衬布|0|kit-2|flask-2|token-1",
+      "composition": "bicycle|flask|kit|token",
+      "cashValue": 1590,
+      "gross": 44,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 1750,
+      "expense": 160,
+      "wrongSeal": false,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": true,
+      "protectivePadding": false,
+      "slow": false,
+      "id": "814-1",
+      "price": 900,
+      "net": 1590,
+      "profit": 0,
+      "cash": 2400,
+      "winner": "expert",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 3,
+      "documents": 2,
+      "links": 2,
+      "goal": 2925,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 690,
+      "canOptOut": false,
+      "bids": 4,
+      "caseDescription": "转运时重打了箱唛。薄胎、内走线和去皮后的轻载排除了重型车。",
+      "opponents": [
+        "salvager",
+        "mechanic"
+      ]
+    },
+    {
+      "seed": "HUBSF04",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "regional",
+      "kind": "wheel",
+      "grade": 1,
+      "tier": 0,
+      "source": "越野修配站",
+      "port": "长滩",
+      "via": null,
+      "theme": "reuse",
+      "fingerprint": "wheel|1|长滩||帆布套|3|kit-1|key-0|drill-2",
+      "composition": "wheel|drill|key|kit",
+      "cashValue": 645,
+      "gross": 79,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 765,
+      "expense": 120,
+      "wrongSeal": true,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": true,
+      "premium": false,
+      "protectivePadding": false,
+      "slow": false,
+      "id": "696-1",
+      "price": 525,
+      "net": 645,
+      "profit": 0,
+      "cash": 2400,
+      "winner": "expert",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 3,
+      "documents": 2,
+      "links": 2,
+      "goal": 2925,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 120,
+      "canOptOut": false,
+      "bids": 2,
+      "caseDescription": "维修站沿用了整车周转箱，重量只够一组传动件，副厂件也能用。",
+      "opponents": [
+        "restorer",
+        "scholar"
+      ]
+    },
+    {
+      "seed": "PORTF05",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "harbor",
+      "kind": "bike",
+      "grade": 2,
+      "tier": 1,
+      "source": "巡回展车队",
+      "port": "横滨",
+      "via": "大阪",
+      "theme": "damage",
+      "fingerprint": "bike|2|横滨|大阪|帆布套|2|kit-2|key-1|flask-0|token-2",
+      "composition": "bike|flask|key|kit|token",
+      "cashValue": 1605,
+      "gross": 283,
+      "goods": 5,
+      "slots": 5,
+      "netSale": 2025,
+      "expense": 420,
+      "wrongSeal": false,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": false,
+      "protectivePadding": true,
+      "slow": false,
+      "id": "255-1",
+      "price": 1100,
+      "net": 1605,
+      "profit": 0,
+      "cash": 3000,
+      "winner": "boss",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 3975,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 505,
+      "canOptOut": false,
+      "bids": 4,
+      "caseDescription": "宽胎和双焰凹印能互证车源，但底板渗油，搬运和修整吃掉了一截差价。",
+      "opponents": [
+        "mechanic",
+        "technician"
+      ]
+    },
+    {
+      "seed": "PORTF06",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "harbor",
+      "kind": "compressor",
+      "grade": 0,
+      "tier": 0,
+      "source": "船厂工具间",
+      "port": "西雅图",
+      "via": "横滨",
+      "theme": "clone",
+      "fingerprint": "compressor|0|西雅图|横滨|防尘毡|2|kit-1|drill-2|lantern-1",
+      "composition": "compressor|drill|kit|lantern",
+      "cashValue": 430,
+      "gross": 112,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 685,
+      "expense": 255,
+      "wrongSeal": false,
+      "copiedSeal": true,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": false,
+      "protectivePadding": false,
+      "slow": false,
+      "id": "617-1",
+      "price": 600,
+      "net": 430,
+      "profit": 0,
+      "cash": 3000,
+      "winner": "boss",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": true,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 3975,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": true,
+      "aiMargin": -170,
+      "canOptOut": true,
+      "bids": 1,
+      "caseDescription": "旧铭牌移植到了拆件机，压力表座有拼痕。别把整修预算都留给竞价。",
+      "opponents": [
+        "curator",
+        "jeweler"
+      ]
+    },
+    {
+      "seed": "ARTSF07",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "gallery",
+      "kind": "projector",
+      "grade": 2,
+      "tier": 2,
+      "source": "巡映器材库",
+      "port": "马赛",
+      "via": "汉堡",
+      "theme": "archive",
+      "fingerprint": "projector|2|马赛|汉堡|防潮衬布|0|film-2|kit-1|film-3|record-0",
+      "composition": "projector|film|film|kit|record",
+      "cashValue": 3995,
+      "gross": 68,
+      "goods": 5,
+      "slots": 5,
+      "netSale": 4835,
+      "expense": 840,
+      "wrongSeal": false,
+      "copiedSeal": false,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": true,
+      "protectivePadding": true,
+      "slow": false,
+      "id": "676-1",
+      "price": 1650,
+      "net": 3995,
+      "profit": 0,
+      "cash": 5200,
+      "winner": "boss",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 6725,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 2345,
+      "canOptOut": false,
+      "bids": 6,
+      "caseDescription": "器材有伤。提单另列内盒，交接簿有留样批次，片盒底层保留着首映原底片。",
+      "opponents": [
+        "salvager",
+        "mechanic"
+      ]
+    },
+    {
+      "seed": "ARTSF08",
+      "validIndustry": true,
+      "validPort": true,
+      "venue": "gallery",
+      "kind": "vase",
+      "grade": 1,
+      "tier": 0,
+      "source": "展览布置行",
+      "port": "宁波",
+      "via": "上海",
+      "theme": "clone",
+      "fingerprint": "vase|1|宁波|上海|帆布套|1|tea-1|key-0|teapot-2",
+      "composition": "vase|key|tea|teapot",
+      "cashValue": 1610,
+      "gross": 54,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 1910,
+      "expense": 300,
+      "wrongSeal": false,
+      "copiedSeal": true,
+      "oldPhoto": false,
+      "crateReuse": false,
+      "premium": false,
+      "protectivePadding": false,
+      "slow": false,
+      "id": "792-1",
+      "price": 1500,
+      "net": 1610,
+      "profit": 0,
+      "cash": 5200,
+      "winner": "expert",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 6725,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 110,
+      "canOptOut": false,
+      "bids": 5,
+      "caseDescription": "同号展陈复制品，转印接缝和重复的浪纹与旧窑工序相悖。随箱茶具仍能变卖。",
+      "opponents": [
+        "curator",
+        "technician"
+      ]
+    },
+    {
+      "seed": "GOLDF09",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "vault",
+      "kind": "watch",
+      "grade": 3,
+      "tier": 3,
+      "source": "遗产保管行",
+      "port": "汉堡",
+      "via": "马赛",
+      "theme": "repair",
+      "fingerprint": "watch|3|汉堡|马赛|防潮衬布|2|key-2|token-1|alarm-2|compass-1",
+      "composition": "watch|alarm|compass|key|token",
+      "cashValue": 20470,
+      "gross": 47,
+      "goods": 5,
+      "slots": 5,
+      "netSale": 22350,
+      "expense": 1880,
+      "wrongSeal": false,
+      "copiedSeal": false,
+      "oldPhoto": true,
+      "crateReuse": false,
+      "premium": true,
+      "protectivePadding": false,
+      "slow": false,
+      "id": "151-1",
+      "price": 4500,
+      "net": 20470,
+      "profit": 0,
+      "cash": 8500,
+      "winner": "expert",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": false,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 11100,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": false,
+      "aiMargin": 15970,
+      "canOptOut": false,
+      "bids": 14,
+      "caseDescription": "旧照中的碎镜已换，回执比照片晚三天。七颗深浅不同的星点、投保与双人签收相互印证。",
+      "opponents": [
+        "photographer",
+        "jeweler"
+      ]
+    },
+    {
+      "seed": "GOLDF10",
+      "validIndustry": false,
+      "validPort": true,
+      "venue": "vault",
+      "kind": "painting",
+      "grade": 0,
+      "tier": 0,
+      "source": "海运旧藏清退",
+      "port": "里斯本",
+      "via": "鹿特丹",
+      "theme": "mismatch",
+      "fingerprint": "painting|0|里斯本|鹿特丹|旧木框|3|film-1|record-2|token-1",
+      "composition": "painting|film|record|token",
+      "cashValue": 1025,
+      "gross": 65,
+      "goods": 4,
+      "slots": 4,
+      "netSale": 1595,
+      "expense": 570,
+      "wrongSeal": false,
+      "copiedSeal": true,
+      "oldPhoto": true,
+      "crateReuse": false,
+      "premium": true,
+      "protectivePadding": false,
+      "slow": true,
+      "id": "587-1",
+      "price": 1250,
+      "net": 1025,
+      "profit": 0,
+      "cash": 8500,
+      "winner": "expert",
+      "bought": false,
+      "loss": false,
+      "sold": true,
+      "passed": true,
+      "prudent": true,
+      "found": 4,
+      "documents": 2,
+      "links": 2,
+      "goal": 11100,
+      "guessed": true,
+      "correctKind": true,
+      "correctAuth": true,
+      "correctCondition": true,
+      "rarityBought": false,
+      "aiWon": true,
+      "aiLoss": true,
+      "aiMargin": -225,
+      "canOptOut": true,
+      "bids": 2,
+      "caseDescription": "同号标签来自旧画框。红蜡只要求双人签收，提单仍是普通运单。修单早于旧照，画芯有规则墨点且仍有损。",
+      "opponents": [
+        "jeweler",
+        "curator"
+      ]
+    }
+  ],
+  "continuous": {
+    "sessions": 100,
+    "crates": 440,
+    "uniqueCodes": 100,
+    "replay": [
+      {
+        "seed": "YARDAAXKNQHEBZ",
+        "lots": 3
+      },
+      {
+        "seed": "YARD6JWAQUUR001",
+        "lots": 3
+      },
+      {
+        "seed": "YARDXUM847RGCG",
+        "lots": 3
+      },
+      {
+        "seed": "YARDQGPCEMLW021",
+        "lots": 3
+      }
+    ],
+    "venueLots": {
+      "warehouse": 60,
+      "regional": 80,
+      "harbor": 100,
+      "gallery": 100,
+      "vault": 100
+    },
+    "uniqueCompositions": 398,
+    "uniqueFingerprints": 440,
+    "duplicateWindow": 10,
+    "sameMain": 0,
+    "sameFingerprint": 0,
+    "sameComposition": 0,
+    "failures": [],
+    "rarity": 3,
+    "rep": 478,
+    "milestones": {
+      "explore": "YARDAAXKNQHEBZ-0",
+      "connect": "YARDAAXKNQHEBZ-0",
+      "withdraw": "YARDAAXKNQHEBZ-1",
+      "discipline": "YARD6JWAQUUR001-0",
+      "buy": "YARDXUM847RGCG-1",
+      "profit": "YARDXUM847RGCG-1",
+      "veteran": "YARDXUM847RGCG-2",
+      "uncover": "YARDQGPCEMLW021-1",
+      "ascend": "YARDQGPCEMLW021-2",
+      "rare": "HUBSXQHEJFFX00E-2",
+      "master": "PORTJCMH7VHA002-3",
+      "expert": "ARTS528TFGYW00G-4",
+      "legend": "GOLDGN9JMXRR00S-1"
+    },
+    "trace": [
+      {
+        "run": 1,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDAAXKNQHEBZ",
+        "repBefore": 0,
+        "repAfter": 4,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARD6JWAQUUR001",
+        "repBefore": 4,
+        "repAfter": 6,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDXUM847RGCG",
+        "repBefore": 6,
+        "repAfter": 16,
+        "profit": 1100,
+        "cash": 2900,
+        "lots": [
+          {
+            "kind": "chest",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 395
+          },
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 705
+          }
+        ]
+      },
+      {
+        "run": 4,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDQGPCEMLW021",
+        "repBefore": 16,
+        "repAfter": 26,
+        "profit": 1630,
+        "cash": 3430,
+        "lots": [
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 2,
+            "profit": 1630
+          },
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 5,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARD9ZBE2BBR00N",
+        "repBefore": 26,
+        "repAfter": 32,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 6,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDGAJF798P010",
+        "repBefore": 32,
+        "repAfter": 42,
+        "profit": 1190,
+        "cash": 2990,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 725
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 465
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 7,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDKM39XSTW00J",
+        "repBefore": 42,
+        "repAfter": 52,
+        "profit": 335,
+        "cash": 2135,
+        "lots": [
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 335
+          },
+          {
+            "kind": "cart",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 8,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDFM6EKTCNZM",
+        "repBefore": 52,
+        "repAfter": 56,
+        "profit": 10,
+        "cash": 1810,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 10
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 9,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDS3XGGHYZ01H",
+        "repBefore": 56,
+        "repAfter": 62,
+        "profit": 1705,
+        "cash": 3505,
+        "lots": [
+          {
+            "kind": "bicycle",
+            "tier": 2,
+            "profit": 1705
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 10,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDDKA5QQMR00A",
+        "repBefore": 62,
+        "repAfter": 72,
+        "profit": 1280,
+        "cash": 3080,
+        "lots": [
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 1100
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 180
+          }
+        ]
+      },
+      {
+        "run": 11,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDE6AQXMRB024",
+        "repBefore": 72,
+        "repAfter": 72,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 12,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDRNT49D8Q00G",
+        "repBefore": 72,
+        "repAfter": 74,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "cart",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 13,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDK8A67Q2300G",
+        "repBefore": 74,
+        "repAfter": 76,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 14,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDT93FQ4EK00U",
+        "repBefore": 76,
+        "repAfter": 78,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "chair",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 15,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDHBETFSF5007",
+        "repBefore": 78,
+        "repAfter": 88,
+        "profit": 510,
+        "cash": 2310,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 415
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 95
+          }
+        ]
+      },
+      {
+        "run": 16,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARD94YHWLQE00G",
+        "repBefore": 88,
+        "repAfter": 88,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 17,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDG65RQPN2010",
+        "repBefore": 88,
+        "repAfter": 90,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 18,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDHQHVJJBE00Z",
+        "repBefore": 90,
+        "repAfter": 96,
+        "profit": 390,
+        "cash": 2190,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 1,
+            "profit": 390
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 19,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARD7Z4BE3X200E",
+        "repBefore": 96,
+        "repAfter": 98,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 20,
+        "desired": "warehouse",
+        "venue": "warehouse",
+        "seed": "YARDRAURKXEU019",
+        "repBefore": 98,
+        "repAfter": 100,
+        "profit": 0,
+        "cash": 1800,
+        "lots": [
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 21,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSGTV4YWFS00C",
+        "repBefore": 100,
+        "repAfter": 106,
+        "profit": 295,
+        "cash": 2695,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 295
+          },
+          {
+            "kind": "compressor",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 22,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSSUHUUYDD00D",
+        "repBefore": 106,
+        "repAfter": 114,
+        "profit": 495,
+        "cash": 2895,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 315
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 180
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 23,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSVTLMAPS902M",
+        "repBefore": 114,
+        "repAfter": 118,
+        "profit": 360,
+        "cash": 2760,
+        "lots": [
+          {
+            "kind": "camera",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 360
+          },
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 24,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSG4TWJ7UH00P",
+        "repBefore": 118,
+        "repAfter": 124,
+        "profit": 740,
+        "cash": 3140,
+        "lots": [
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 1,
+            "profit": 740
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 25,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSXQHEJFFX00E",
+        "repBefore": 124,
+        "repAfter": 130,
+        "profit": 2035,
+        "cash": 4435,
+        "lots": [
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 3,
+            "profit": 2035
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 26,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBS2MHSKX7V02H",
+        "repBefore": 130,
+        "repAfter": 136,
+        "profit": 1400,
+        "cash": 3800,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 1400
+          }
+        ]
+      },
+      {
+        "run": 27,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSZYL24LL901P",
+        "repBefore": 136,
+        "repAfter": 140,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "compressor",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 28,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSPXZWMBWE00U",
+        "repBefore": 140,
+        "repAfter": 142,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 29,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSTGQY8TEC00M",
+        "repBefore": 142,
+        "repAfter": 148,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 30,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBS8NRNQQ7Y00T",
+        "repBefore": 148,
+        "repAfter": 158,
+        "profit": 1245,
+        "cash": 3645,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 2,
+            "profit": 485
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 760
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 31,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSSXWE88LS01A",
+        "repBefore": 158,
+        "repAfter": 166,
+        "profit": 495,
+        "cash": 2895,
+        "lots": [
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "compressor",
+            "tier": 1,
+            "profit": 495
+          }
+        ]
+      },
+      {
+        "run": 32,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSEC5GB4TY004",
+        "repBefore": 166,
+        "repAfter": 166,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 33,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSG83QRYL502F",
+        "repBefore": 166,
+        "repAfter": 170,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 34,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSWYMW8YZ2008",
+        "repBefore": 170,
+        "repAfter": 174,
+        "profit": 140,
+        "cash": 2540,
+        "lots": [
+          {
+            "kind": "chair",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 140
+          }
+        ]
+      },
+      {
+        "run": 35,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBS699APHBC02I",
+        "repBefore": 174,
+        "repAfter": 174,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 36,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSLQGP7HBB00I",
+        "repBefore": 174,
+        "repAfter": 188,
+        "profit": 3005,
+        "cash": 5405,
+        "lots": [
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 100
+          },
+          {
+            "kind": "bicycle",
+            "tier": 2,
+            "profit": 2235
+          },
+          {
+            "kind": "compressor",
+            "tier": 1,
+            "profit": 670
+          },
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 37,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSQ7KWRL8900D",
+        "repBefore": 188,
+        "repAfter": 194,
+        "profit": 1180,
+        "cash": 3580,
+        "lots": [
+          {
+            "kind": "arcade",
+            "tier": 1,
+            "profit": 1180
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 38,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSZ7482JNZ00B",
+        "repBefore": 194,
+        "repAfter": 198,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 39,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBSTQCZEUTY00F",
+        "repBefore": 198,
+        "repAfter": 198,
+        "profit": 0,
+        "cash": 2400,
+        "lots": [
+          {
+            "kind": "gramophone",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 40,
+        "desired": "regional",
+        "venue": "regional",
+        "seed": "HUBS8AA5FHN900K",
+        "repBefore": 198,
+        "repAfter": 204,
+        "profit": 410,
+        "cash": 2810,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 410
+          },
+          {
+            "kind": "cart",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 41,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTVEZ4WY4M00K",
+        "repBefore": 204,
+        "repAfter": 210,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 42,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTZEW8UW7S00E",
+        "repBefore": 210,
+        "repAfter": 212,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 43,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTJCMH7VHA002",
+        "repBefore": 212,
+        "repAfter": 220,
+        "profit": 2205,
+        "cash": 5205,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "compressor",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 2,
+            "profit": 2205
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 44,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTJG7ZF8M900B",
+        "repBefore": 220,
+        "repAfter": 228,
+        "profit": 370,
+        "cash": 3370,
+        "lots": [
+          {
+            "kind": "chair",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 335
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 35
+          }
+        ]
+      },
+      {
+        "run": 45,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTGXLCEAE200L",
+        "repBefore": 228,
+        "repAfter": 232,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 46,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORT84SSMRTL00M",
+        "repBefore": 232,
+        "repAfter": 232,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cart",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 47,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTLJDK45NV00V",
+        "repBefore": 232,
+        "repAfter": 236,
+        "profit": 475,
+        "cash": 3475,
+        "lots": [
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 475
+          },
+          {
+            "kind": "gramophone",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 48,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTCNW5GMRB01X",
+        "repBefore": 236,
+        "repAfter": 240,
+        "profit": 150,
+        "cash": 3150,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 150
+          },
+          {
+            "kind": "compressor",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 49,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTL29SV66P00B",
+        "repBefore": 240,
+        "repAfter": 260,
+        "profit": 1755,
+        "cash": 4755,
+        "lots": [
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 145
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 220
+          },
+          {
+            "kind": "safe",
+            "tier": 1,
+            "profit": 1040
+          },
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 350
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 50,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTCXZL7WMP01J",
+        "repBefore": 260,
+        "repAfter": 260,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 51,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTCJTKUA47014",
+        "repBefore": 260,
+        "repAfter": 268,
+        "profit": 825,
+        "cash": 3825,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 205
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "compressor",
+            "tier": 1,
+            "profit": 620
+          }
+        ]
+      },
+      {
+        "run": 52,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORT8956DWNW01X",
+        "repBefore": 268,
+        "repAfter": 282,
+        "profit": 2315,
+        "cash": 5315,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 1,
+            "profit": 885
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 285
+          },
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 1145
+          }
+        ]
+      },
+      {
+        "run": 53,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORT957A9BPX008",
+        "repBefore": 282,
+        "repAfter": 282,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "radio",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 54,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTT4EX6WH400Y",
+        "repBefore": 282,
+        "repAfter": 284,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cart",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bench",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 55,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTDLUW3JA200H",
+        "repBefore": 284,
+        "repAfter": 296,
+        "profit": 1040,
+        "cash": 4040,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 1,
+            "profit": 270
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 770
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 56,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORT7W99WZM600A",
+        "repBefore": 296,
+        "repAfter": 306,
+        "profit": 470,
+        "cash": 3470,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 295
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 175
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 57,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTF5FBGQQR014",
+        "repBefore": 306,
+        "repAfter": 308,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "compressor",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 58,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTX8HTDGSH018",
+        "repBefore": 308,
+        "repAfter": 310,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 59,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORT9UK8KVKM01O",
+        "repBefore": 310,
+        "repAfter": 316,
+        "profit": 630,
+        "cash": 3630,
+        "lots": [
+          {
+            "kind": "cart",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 630
+          },
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 60,
+        "desired": "harbor",
+        "venue": "harbor",
+        "seed": "PORTTZHJPZGB003",
+        "repBefore": 316,
+        "repAfter": 318,
+        "profit": 0,
+        "cash": 3000,
+        "lots": [
+          {
+            "kind": "bench",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "radio",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "fan",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "compressor",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 61,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSDMC64EDX002",
+        "repBefore": 318,
+        "repAfter": 326,
+        "profit": 880,
+        "cash": 6080,
+        "lots": [
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 130
+          },
+          {
+            "kind": "chair",
+            "tier": 1,
+            "profit": 750
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 62,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS6RV6GWTJ00A",
+        "repBefore": 326,
+        "repAfter": 330,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "telescope",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 63,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS528TFGYW00G",
+        "repBefore": 330,
+        "repAfter": 338,
+        "profit": 1160,
+        "cash": 6360,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 1160
+          }
+        ]
+      },
+      {
+        "run": 64,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSRRB5RZL6003",
+        "repBefore": 338,
+        "repAfter": 344,
+        "profit": -10,
+        "cash": 5190,
+        "lots": [
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": -10
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 65,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS7VYENN9J010",
+        "repBefore": 344,
+        "repAfter": 344,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "watch",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 66,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSMUL9Y4WX01Q",
+        "repBefore": 344,
+        "repAfter": 346,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 67,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS32NK7PUP00D",
+        "repBefore": 346,
+        "repAfter": 348,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 68,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSRRHF9QDZ02T",
+        "repBefore": 348,
+        "repAfter": 348,
+        "profit": -280,
+        "cash": 4920,
+        "lots": [
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": -280
+          },
+          {
+            "kind": "telescope",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 69,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSGYBMCVNF00J",
+        "repBefore": 348,
+        "repAfter": 352,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 70,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSBPVPQCCH02D",
+        "repBefore": 352,
+        "repAfter": 356,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 3,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 71,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSRSAD2X9Q004",
+        "repBefore": 356,
+        "repAfter": 364,
+        "profit": 690,
+        "cash": 5890,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 690
+          },
+          {
+            "kind": "chair",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 72,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSJE5A2XCE00V",
+        "repBefore": 364,
+        "repAfter": 366,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "projector",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 2,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 73,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSAZWU7W8A02Q",
+        "repBefore": 366,
+        "repAfter": 368,
+        "profit": -180,
+        "cash": 5020,
+        "lots": [
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": -180
+          }
+        ]
+      },
+      {
+        "run": 74,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS48JTVTUB01D",
+        "repBefore": 368,
+        "repAfter": 370,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 75,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSCK2UL82P00Z",
+        "repBefore": 370,
+        "repAfter": 376,
+        "profit": 1170,
+        "cash": 6370,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 1170
+          },
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 76,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSHPLME5W300I",
+        "repBefore": 376,
+        "repAfter": 380,
+        "profit": 945,
+        "cash": 6145,
+        "lots": [
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 945
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 77,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSWDMU92Z702L",
+        "repBefore": 380,
+        "repAfter": 386,
+        "profit": 660,
+        "cash": 5860,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 660
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 78,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTS23R6ZKNF01Q",
+        "repBefore": 386,
+        "repAfter": 392,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 79,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSX83FDW3Y01W",
+        "repBefore": 392,
+        "repAfter": 396,
+        "profit": 0,
+        "cash": 5200,
+        "lots": [
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 80,
+        "desired": "gallery",
+        "venue": "gallery",
+        "seed": "ARTSA76EE7L2005",
+        "repBefore": 396,
+        "repAfter": 400,
+        "profit": 385,
+        "cash": 5585,
+        "lots": [
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 385
+          },
+          {
+            "kind": "sewing",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 81,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDE2V4PHGU016",
+        "repBefore": 400,
+        "repAfter": 400,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 82,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDWESTGZCJ01K",
+        "repBefore": 400,
+        "repAfter": 402,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "crown",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 83,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDU5JH62CT014",
+        "repBefore": 402,
+        "repAfter": 402,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 84,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDMA7X2SJE00B",
+        "repBefore": 402,
+        "repAfter": 402,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bike",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 85,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDX35VRC2Q009",
+        "repBefore": 402,
+        "repAfter": 406,
+        "profit": 1770,
+        "cash": 10270,
+        "lots": [
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 1770
+          },
+          {
+            "kind": "crown",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 86,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLD4ZNS8B2S00V",
+        "repBefore": 406,
+        "repAfter": 418,
+        "profit": 1440,
+        "cash": 9940,
+        "lots": [
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 1,
+            "profit": 1155
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 285
+          }
+        ]
+      },
+      {
+        "run": 87,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDZC4654M5009",
+        "repBefore": 418,
+        "repAfter": 418,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "vase",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 88,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDRMRPFRBZ008",
+        "repBefore": 418,
+        "repAfter": 422,
+        "profit": 530,
+        "cash": 9030,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 530
+          },
+          {
+            "kind": "bike",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 89,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDRLFCEJYG02R",
+        "repBefore": 422,
+        "repAfter": 426,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "gramophone",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 90,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDXLSU8EC600W",
+        "repBefore": 426,
+        "repAfter": 430,
+        "profit": -100,
+        "cash": 8400,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "crown",
+            "tier": 0,
+            "profit": -100
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 91,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDHHWWLYVM01D",
+        "repBefore": 430,
+        "repAfter": 434,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "racket",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 92,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDB23WVNDZ01G",
+        "repBefore": 434,
+        "repAfter": 438,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "painting",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "safe",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 93,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDXHFPUA49003",
+        "repBefore": 438,
+        "repAfter": 440,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "wheel",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "arcade",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 94,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDGN9JMXRR00S",
+        "repBefore": 440,
+        "repAfter": 446,
+        "profit": 800,
+        "cash": 9300,
+        "lots": [
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 1,
+            "profit": 800
+          },
+          {
+            "kind": "vase",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "bike",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 95,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDKA8BHNU502I",
+        "repBefore": 446,
+        "repAfter": 448,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "amplifier",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "watch",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "bicycle",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "painting",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 96,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLD8XH5F6YE009",
+        "repBefore": 448,
+        "repAfter": 456,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "crown",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "typewriter",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 97,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDUD2P6R3701W",
+        "repBefore": 456,
+        "repAfter": 464,
+        "profit": 390,
+        "cash": 8890,
+        "lots": [
+          {
+            "kind": "arcade",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "projector",
+            "tier": 3,
+            "profit": 0
+          },
+          {
+            "kind": "vase",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 390
+          },
+          {
+            "kind": "racket",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 98,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDL5VTM5WT016",
+        "repBefore": 464,
+        "repAfter": 470,
+        "profit": 75,
+        "cash": 8575,
+        "lots": [
+          {
+            "kind": "painting",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "sextant",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "amplifier",
+            "tier": 0,
+            "profit": 75
+          },
+          {
+            "kind": "gramophone",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "telescope",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 99,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDDGS9EHWG00W",
+        "repBefore": 470,
+        "repAfter": 474,
+        "profit": 1410,
+        "cash": 9910,
+        "lots": [
+          {
+            "kind": "bike",
+            "tier": 1,
+            "profit": 1410
+          },
+          {
+            "kind": "chest",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "console",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "wheel",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "cabinet",
+            "tier": 1,
+            "profit": 0
+          }
+        ]
+      },
+      {
+        "run": 100,
+        "desired": "vault",
+        "venue": "vault",
+        "seed": "GOLDTKEJR2TM022",
+        "repBefore": 474,
+        "repAfter": 478,
+        "profit": 0,
+        "cash": 8500,
+        "lots": [
+          {
+            "kind": "safe",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "crown",
+            "tier": 1,
+            "profit": 0
+          },
+          {
+            "kind": "chair",
+            "tier": 0,
+            "profit": 0
+          },
+          {
+            "kind": "camera",
+            "tier": 2,
+            "profit": 0
+          },
+          {
+            "kind": "sewing",
+            "tier": 0,
+            "profit": 0
+          }
+        ]
+      }
+    ]
+  },
+  "scope": "仓位按件核对登记标识、前箱和隐藏层位、包装与重量。独立 3D 遮挡检查见 docs/stock；这一统计未进行货柜全部可用空间的体积仿真。"
+}

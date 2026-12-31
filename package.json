@@ -1,0 +1,37 @@
+{
+  "name": "cratebid",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "npm run dev",
+    "build": "node scripts/build.mjs",
+    "build:taptap": "node scripts/build-taptap-h5.mjs",
+    "build:taptap:r4": "node scripts/build-taptap-h5.mjs --tag r4",
+    "build:taptap:r5": "node scripts/build-taptap-h5.mjs --tag r5",
+    "test": "node --test tests/*.test.mjs",
+    "test:career": "node scripts/career.mjs",
+    "test:matrix": "node scripts/matrix.mjs",
+    "balance": "node scripts/balance.mjs",
+    "test:small-gallery": "node scripts/freight-gallery.mjs",
+    "test:gallery": "node scripts/gallery.mjs",
+    "test:perf": "node scripts/perf.mjs",
+    "test:recovery": "node scripts/recovery.mjs",
+    "test:freight": "node scripts/freight.mjs",
+    "test:advanced": "node scripts/field.mjs --replay",
+    "test:phone": "node scripts/field.mjs --phone",
+    "test:clearance": "node scripts/clearance.mjs",
+    "test:props": "node scripts/small-cargo.mjs",
+    "balance:evidence": "node scripts/evidence.mjs",
+    "balance:roles": "node scripts/role-balance.mjs",
+    "test:browser": "npm run build:taptap:r5 && node scripts/verify-r5.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11",
+    "playwright": "1.58.2"
+  },
+  "license": "MIT"
+}
